@@ -1,0 +1,167 @@
+.sponsors-section {
+  padding: 5rem 2rem;
+  background: linear-gradient(135deg, var(--bg-primary), var(--bg-secondary));
+}
+
+.sponsors-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.sponsors-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.sponsors-description {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.sponsor-category {
+  margin-bottom: 4rem;
+}
+
+.sponsor-category-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sponsor-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 150px;
+  position: relative;
+  overflow: hidden;
+}
+
+.sponsor-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.sponsor-card.gold::before {
+  background: linear-gradient(90deg, var(--google-yellow), #FFD700);
+}
+
+.sponsor-card.silver::before {
+  background: linear-gradient(90deg, #C0C0C0, #E8E8E8);
+}
+
+.sponsor-card.partner::before {
+  background: linear-gradient(90deg, var(--google-green), var(--google-blue));
+}
+
+.sponsor-card.media::before {
+  background: linear-gradient(90deg, var(--google-red), var(--google-yellow));
+}
+
+.sponsor-card:hover::before {
+  transform: scaleX(1);
+}
+
+.sponsor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px var(--shadow);
+}
+
+.sponsor-card.gold:hover {
+  border-color: var(--google-yellow);
+  box-shadow: 0 12px 32px rgba(251, 188, 4, 0.3);
+}
+
+.sponsor-card.silver:hover {
+  border-color: #C0C0C0;
+}
+
+.sponsor-card.partner:hover {
+  border-color: var(--google-green);
+  box-shadow: 0 12px 32px rgba(52, 168, 83, 0.3);
+}
+
+.sponsor-card.media:hover {
+  border-color: var(--google-red);
+  box-shadow: 0 12px 32px rgba(234, 67, 53, 0.3);
+}
+
+.sponsor-logo {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.sponsor-cta {
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: var(--bg-secondary);
+  border-radius: 16px;
+  border: 2px solid var(--border-color);
+  margin-top: 3rem;
+}
+
+.sponsor-cta p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.sponsor-contact-btn {
+  display: inline-block;
+  padding: 0.875rem 2rem;
+  background: linear-gradient(135deg, var(--google-blue), var(--google-green));
+  color: white;
+  text-decoration: none;
+  border-radius: 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sponsor-contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(66, 133, 244, 0.4);
+}
+
+@media (max-width: 768px) {
+  .sponsor-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .sponsor-card {
+    min-height: 120px;
+    padding: 1.5rem;
+  }
+}
+

@@ -1,0 +1,146 @@
+.blog-post-page {
+  min-height: calc(100vh - 80px);
+  padding: 3rem 2rem;
+  background-color: var(--bg-primary);
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: var(--google-blue);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--google-green);
+}
+
+.blog-post {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.blog-post-header {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.blog-post-meta {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.blog-post-author {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.blog-post-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.blog-post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.blog-tag {
+  padding: 0.4rem 1rem;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.blog-post-content {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+.blog-post-content h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  margin: 2rem 0 1rem;
+  color: var(--text-primary);
+}
+
+.blog-post-content h2 {
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin: 1.5rem 0 1rem;
+  color: var(--text-primary);
+}
+
+.blog-post-content h3 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin: 1.25rem 0 0.75rem;
+  color: var(--text-primary);
+}
+
+.blog-post-content p {
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.blog-post-content code {
+  background-color: var(--bg-secondary);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: "Courier New", monospace;
+  font-size: 0.9em;
+  color: var(--google-blue);
+}
+
+.blog-post-content pre {
+  background-color: var(--bg-secondary);
+  padding: 1.5rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid var(--border-color);
+}
+
+.blog-post-content pre code {
+  background: none;
+  padding: 0;
+  color: var(--text-primary);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-post-page {
+    padding: 2rem 1rem;
+  }
+
+  .blog-post-content {
+    font-size: 1rem;
+  }
+}
+

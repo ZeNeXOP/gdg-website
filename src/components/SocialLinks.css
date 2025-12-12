@@ -1,0 +1,106 @@
+.social-links {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, var(--bg-secondary), var(--bg-primary));
+}
+
+.social-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--google-blue), var(--google-green));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.social-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 2.5rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.social-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 2rem;
+  background-color: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  min-width: 120px;
+  position: relative;
+  overflow: hidden;
+}
+
+.social-icon::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--icon-color);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.social-icon:hover::before {
+  transform: scaleX(1);
+}
+
+.social-icon:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+  border-color: var(--icon-color);
+}
+
+.social-icon-emoji {
+  font-size: 2.5rem;
+  transition: transform 0.3s ease;
+}
+
+.social-icon:hover .social-icon-emoji {
+  transform: scale(1.2) rotate(5deg);
+}
+
+.social-icon-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover .social-icon-name {
+  color: var(--icon-color);
+}
+
+@media (max-width: 768px) {
+  .social-icons {
+    gap: 1rem;
+  }
+
+  .social-icon {
+    min-width: 100px;
+    padding: 1.25rem 1.5rem;
+  }
+
+  .social-icon-emoji {
+    font-size: 2rem;
+  }
+}
+

@@ -1,0 +1,163 @@
+.events-page {
+  min-height: calc(100vh - 80px);
+  background-color: var(--bg-primary);
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.event-list-item {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease-out;
+  animation-fill-mode: both;
+}
+
+.event-list-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.event-list-item:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.event-list-item:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.event-list-item:hover {
+  transform: translateX(8px);
+  box-shadow: 0 8px 24px var(--shadow);
+  border-color: var(--google-yellow);
+}
+
+.event-list-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+  padding: 1rem;
+  background: linear-gradient(135deg, var(--google-blue), var(--google-green));
+  border-radius: 12px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.event-date-day {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.event-date-month {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  margin-top: 0.25rem;
+}
+
+.event-list-content {
+  flex: 1;
+}
+
+.event-list-title {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.event-list-description {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.event-list-location {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.event-list-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.event-action-btn {
+  padding: 0.6rem 1.5rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  display: inline-block;
+  border: 2px solid var(--google-blue);
+  color: var(--google-blue);
+  background: transparent;
+}
+
+.event-action-btn:hover {
+  background-color: var(--google-blue);
+  color: white;
+  transform: scale(1.05);
+}
+
+.event-action-btn.primary {
+  background-color: var(--google-blue);
+  color: white;
+}
+
+.event-action-btn.primary:hover {
+  background-color: var(--google-green);
+  border-color: var(--google-green);
+}
+
+.no-events {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .event-list-item {
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .event-list-date {
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: auto;
+  }
+
+  .event-date-day {
+    font-size: 1.5rem;
+  }
+
+  .event-list-title {
+    font-size: 1.4rem;
+  }
+}
+
