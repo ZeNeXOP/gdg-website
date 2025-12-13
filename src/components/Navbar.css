@@ -104,6 +104,93 @@
   border-color: var(--google-blue);
 }
 
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0;
+  transition: color 0.2s ease;
+  font-family: inherit;
+}
+
+.nav-dropdown-toggle:hover {
+  color: var(--google-blue);
+}
+
+.nav-dropdown.active .nav-dropdown-toggle {
+  color: var(--google-blue);
+}
+
+.dropdown-arrow {
+  font-size: 0.7rem;
+  transition: transform 0.2s ease;
+}
+
+.nav-dropdown:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  background-color: var(--bg-primary);
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px var(--shadow);
+  min-width: 220px;
+  z-index: 1000;
+  padding: 0.5rem 0;
+  animation: fadeInDown 0.2s ease;
+}
+
+.nav-dropdown-menu a {
+  display: block;
+  padding: 0.75rem 1.5rem;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.nav-dropdown-menu a::after {
+  display: none;
+}
+
+.nav-dropdown-menu a:hover {
+  background-color: var(--bg-secondary);
+  color: var(--google-blue);
+}
+
+.nav-dropdown-menu a.active {
+  background-color: var(--bg-secondary);
+  color: var(--google-blue);
+  font-weight: 600;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @media (max-width: 768px) {
   .nav-container {
     padding: 1rem;
@@ -113,6 +200,11 @@
   .nav-links {
     gap: 1rem;
     font-size: 0.85rem;
+  }
+
+  .nav-dropdown-menu {
+    left: auto;
+    right: 0;
   }
 }
 

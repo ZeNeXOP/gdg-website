@@ -11,6 +11,15 @@ import CommunitySubmit from "./pages/CommunitySubmit";
 import Events from "./pages/Events";
 import Resources from "./pages/Resources";
 import FAQ from "./pages/FAQ";
+import Forum from "./pages/Forum";
+import ForumThread from "./pages/ForumThread";
+import ForumNew from "./pages/ForumNew";
+import MemberBlogs from "./pages/MemberBlogs";
+import MemberBlogPost from "./pages/MemberBlogPost";
+import TechInsights from "./pages/TechInsights";
+import TechInsightsArticle from "./pages/TechInsightsArticle";
+import OpenSource from "./pages/OpenSource";
+import Communities from "./pages/Communities";
 import "./App.css";
 
 const DarkModeContext = createContext<{
@@ -42,6 +51,15 @@ function AppContent() {
           <Route path="/events" element={<Events />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/faq" element={<FAQ />} />
+          <Route path="/forum" element={<Forum />} />
+          <Route path="/forum/thread/:id" element={<ForumThread />} />
+          <Route path="/forum/new" element={<ForumNew />} />
+          <Route path="/member-blogs" element={<MemberBlogs />} />
+          <Route path="/member-blogs/:id" element={<MemberBlogPost />} />
+          <Route path="/tech-insights" element={<TechInsights />} />
+          <Route path="/tech-insights/article/:id" element={<TechInsightsArticle />} />
+          <Route path="/open-source" element={<OpenSource />} />
+          <Route path="/communities" element={<Communities />} />
         </Routes>
       </main>
       <footer className="footer">
